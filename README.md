@@ -36,4 +36,4 @@ Simple optimizations, optimized with numpy, reduced code length to 33 lines from
 
 ### Note (optimizations) : used arrays and dot product.
 
-see ya at v4
+See ya at v4!
