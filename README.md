@@ -14,11 +14,17 @@ The goal of the network is simple. when given any 4 digit or lower no., it has t
 4. the input is neither 4 digits, nor does it has the number 4 in it
 
 For this, i first used len to count the no. of digits in the input, and stored the value after dividing by 10 as the activation value of the first neuron of the input layer.
+
 Then is used set to find what digits does the input have then used a conditional if block to store 0.1 as the activation value of the neuron 2 of the input layer if the input has 4 in it else, it stores 0
-next i decided to chose -1 to 1 as the range where i want all the values inside the sigmoid to fall into, to this extent i carefully handpicked the weights for both the connections of each neuron of the hidden layer and a bias for each of them too
-then i stored their activations into a variable by manually first calculating the values inside the sigmoid function through the general (weight1*activation1 + weight2*activation2 + bias) formula which i then inputted into a hand written sigmoid function.
+
+Next i decided to chose -1 to 1 as the range where i want all the values inside the sigmoid to fall into, to this extent i carefully handpicked the weights for both the connections of each neuron of the hidden layer and a bias for each of them too
+
+Then i stored their activations into a variable by manually first calculating the values inside the sigmoid function through the general (weight1*activation1 + weight2*activation2 + bias) formula which i then inputted into a hand written sigmoid function.
+
 Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
-then i calculated the all the weights and biases of the output layer neurons painstakingly by hands for over a few hours, yes all 12 of them all with just a notebook and my brain, then i used those weights and biases to calculate the activations of the output layer, then printed out these values
-i also rand a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
+
+Then i calculated the all the weights and biases of the output layer neurons painstakingly by hands for over a few hours, yes all 12 of them all with just a notebook and my brain, then i used those weights and biases to calculate the activations of the output layer, then printed out these values
+
+I also rand a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
 margin=+0.011988 | num=1000 | exp=a2_2 pred=a2_2 | outs=[0.6318, 0.6225, 0.6438, 0.5956]
 this was the closest the outputs of these neurons got, see sweep_report.txt or sweep_results.csv for anything else, see at v3
