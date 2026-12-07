@@ -27,4 +27,7 @@ Then i calculated the all the weights and biases of the output layer neurons pai
 
 I also rand a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
 margin=+0.011988 | num=1000 | exp=a2_2 pred=a2_2 | outs=[0.6318, 0.6225, 0.6438, 0.5956]
-this was the closest the outputs of these neurons got, see sweep_report.txt or sweep_results.csv for anything else, see at v3
+this was the closest the outputs of these neurons got, see sweep_report.txt or sweep_results.csv for anything else, see ya at v3
+
+v3:
+Simple optimizations, optimized with numpy, reduced code length to 33 lines from 44, a sharp 11 lines cut or 25% smaller code with about the same output, same sweep cause the output and the values of the weights and biases are the same.
