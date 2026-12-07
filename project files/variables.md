@@ -13,3 +13,10 @@ and the second numeric digit signifies the no./ position of the neuron in the gi
    the given layer and the second is for the the position of the neuron in the previous layer which it is connected to.
 
 3.ob0-ob3 and hb0-hb1 : biases of the output layer neurons (o) and the hidden layer neurons (h) respectively, where the digit signifies the position of the neuron in the given layer.
+
+v3:
+in_1 & in_2 : input neurons 1 and 2.
+a0_0 & a0_1 : same as previous.
+iactiv, oct, hact : activation arrays of the input, output and the hidden layer neurons respectively.
+owet & hwet : weight matrix of the output and hidden layer neurons respectively.
+obias & hbias : biases of output and hidden layer neurons respectively.
