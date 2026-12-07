@@ -15,6 +15,7 @@ and the second numeric digit signifies the no./ position of the neuron in the gi
 3.ob0-ob3 and hb0-hb1 : biases of the output layer neurons (o) and the hidden layer neurons (h) respectively, where the digit signifies the position of the neuron in the given layer.
 
 v3:
+
 in_1 & in_2 : input neurons 1 and 2.
 
 a0_0 & a0_1 : same as previous.
