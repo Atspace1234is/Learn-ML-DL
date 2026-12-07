@@ -34,4 +34,4 @@ this was the closest the outputs of these neurons got, see sweep_report.txt or s
 ### v3:
 Simple optimizations, optimized with numpy, reduced code length to 33 lines from 44, a sharp 11 lines cut or 25% smaller code with about the same output, same sweep cause the output and the values of the weights and biases are the same.
 
-### NOTE (optimizations) : used arrays and dot product.
+### Note (optimizations) : used arrays and dot product.
