@@ -1,4 +1,4 @@
-```neuron_1 = int(input('enter any no.'))
+neuron_1 = int(input('enter any no.'))
 neuron_1 = neuron_1/10
 bias = -1
 h_neuron_1 = 0.6
@@ -16,4 +16,4 @@ elif neuron_4 < h_neuron_1 <= neuron_5:
  print(3)
 else:
  print(0)
-```
+
