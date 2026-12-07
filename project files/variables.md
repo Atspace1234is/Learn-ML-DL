@@ -1,7 +1,11 @@
 imp. variables i used:
+
 v1:
+
 neuron 1 : for input neuron
+
 h_neuron_1 : for the neuron of the hidden layer
+
 neuron 2-5 : just for the hard coded boundaries of the output
 
 v2:
