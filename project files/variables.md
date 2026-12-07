@@ -16,7 +16,11 @@ and the second numeric digit signifies the no./ position of the neuron in the gi
 
 v3:
 in_1 & in_2 : input neurons 1 and 2.
+
 a0_0 & a0_1 : same as previous.
+
 iactiv, oct, hact : activation arrays of the input, output and the hidden layer neurons respectively.
+
 owet & hwet : weight matrix of the output and hidden layer neurons respectively.
+
 obias & hbias : biases of output and hidden layer neurons respectively.
