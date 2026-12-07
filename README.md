@@ -1,10 +1,12 @@
 # Learn-ML-DL
 just my projects as I learn ML and DL
 
-v1:
+## version history:
+
+### v1:
 Its a single neuron mlp with 1 input neuron and 1 hidden layer neuron , while the code says neurons for output neurons, they are just hardcoded boundaries to see where the activation of the hidden layer neuron falls in.
 
-v2:
+### v2:
 Its a big jump up from the previous version, its a 2 X 2 X 3 architecture with 2 neurons in the input layer, 2 in the hidden layer and 4 in the output layer.
 
 The goal of the network is simple. when given any 4 digit or lower no., it has to predict one the following four things:
@@ -21,13 +23,15 @@ Next i decided to chose -1 to 1 as the range where i want all the values inside 
 
 Then i stored their activations into a variable by manually first calculating the values inside the sigmoid function through the general (weight1*activation1 + weight2*activation2 + bias) formula which i then inputted into a hand written sigmoid function.
 
-Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
+# Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
 
 Then i calculated the all the weights and biases of the output layer neurons painstakingly by hands for over a few hours, yes all 12 of them all with just a notebook and my brain, then i used those weights and biases to calculate the activations of the output layer, then printed out these values
 
-I also rand a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
+I also ran a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
 margin=+0.011988 | num=1000 | exp=a2_2 pred=a2_2 | outs=[0.6318, 0.6225, 0.6438, 0.5956]
-this was the closest the outputs of these neurons got, see sweep_report.txt or sweep_results.csv for anything else, see ya at v3
+this was the closest the outputs of these neurons got, see sweep_report.txt or sweep_results.csv from for anything else, see ya at v3
 
-v3:
+### v3:
 Simple optimizations, optimized with numpy, reduced code length to 33 lines from 44, a sharp 11 lines cut or 25% smaller code with about the same output, same sweep cause the output and the values of the weights and biases are the same.
+
+# NOTE (optimizations) : used arrays and dot product.
