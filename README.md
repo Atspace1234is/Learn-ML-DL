@@ -23,7 +23,7 @@ Next i decided to chose -1 to 1 as the range where i want all the values inside 
 
 Then i stored their activations into a variable by manually first calculating the values inside the sigmoid function through the general (weight1*activation1 + weight2*activation2 + bias) formula which i then inputted into a hand written sigmoid function.
 
-# Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
+### Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
 
 Then i calculated the all the weights and biases of the output layer neurons painstakingly by hands for over a few hours, yes all 12 of them all with just a notebook and my brain, then i used those weights and biases to calculate the activations of the output layer, then printed out these values
 
@@ -34,4 +34,4 @@ this was the closest the outputs of these neurons got, see sweep_report.txt or s
 ### v3:
 Simple optimizations, optimized with numpy, reduced code length to 33 lines from 44, a sharp 11 lines cut or 25% smaller code with about the same output, same sweep cause the output and the values of the weights and biases are the same.
 
-# NOTE (optimizations) : used arrays and dot product.
+### NOTE (optimizations) : used arrays and dot product.
