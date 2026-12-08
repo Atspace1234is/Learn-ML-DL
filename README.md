@@ -25,6 +25,8 @@ Then i stored their activations into a variable by manually first calculating th
 
 ### Note : i gave each neuron of the hidden layer a job , neuron 1 decides how big the input is and the neuron 2 decides whether 4 is present in the input, and i set the weight of the connection to input neuron 2 and 1 to 0 for the neuron 1 and 2 of the hidden layer respectively
 
+### Note : i pruned the original 6 neuron concept to leave just 2 since the other 4 were mostly redundant.
+
 Then i calculated the all the weights and biases of the output layer neurons painstakingly by hands for over a few hours, yes all 12 of them all with just a notebook and my brain, then i used those weights and biases to calculate the activations of the output layer, then printed out these values
 
 I also ran a sweep script of all 9999 possible no. combinations and the result was 100% accuracy with 0 mismatches,
